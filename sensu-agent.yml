@@ -1,0 +1,7 @@
+backend-url:
+  - "ws://172.31.68.254:8081"
+name: "ceph-node1"
+namespace: "default"
+subscriptions:
+  - "linux"
+  - "storage-nodes"
